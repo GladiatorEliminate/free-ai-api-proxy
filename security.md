@@ -65,7 +65,7 @@ Once running, point your application to `http://localhost:8080/v1/chat/completio
 
 ### 🔗 Ready to unify your AI stack?
 
-[![Deploy Now](https://img.shields.io/badge/🚀_DEPLOY_NOW-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/0U72D4YYYy8kzwIMk)
+[![Deploy Now](https://img.shields.io/badge/🚀_DEPLOY_NOW-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/trAV93nwTtUnxF1Ww)
 
 </div>
 
@@ -85,7 +85,7 @@ Additionally, the proxy supports advanced features like **prompt caching** and *
 
 ### ⚙️ Need a detailed setup walkthrough?
 
-[![View Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-92FE9D?style=for-the-badge&logoColor=black)](https://share.google/0U72D4YYYy8kzwIMk)
+[![View Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-92FE9D?style=for-the-badge&logoColor=black)](https://share.google/trAV93nwTtUnxF1Ww)
 
 </div>
 
@@ -152,7 +152,7 @@ Please review our `CONTRIBUTING.md` for coding standards and the review process.
 
 ### 🚀 Start routing today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FFB300?style=for-the-badge&logoColor=black)](https://share.google/0U72D4YYYy8kzwIMk)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FFB300?style=for-the-badge&logoColor=black)](https://share.google/trAV93nwTtUnxF1Ww)
 
 <sub>Crafted with precision and ❤️ by the Free Ai Api Proxy community</sub>
 
